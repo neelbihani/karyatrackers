@@ -1,16 +1,36 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Karyatrackers
 
-Currently, two official plugins are available:
+### AI-Based Government Project Monitoring Dashboard
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Karyatrackers is a web-based project monitoring dashboard designed to help monitor government construction projects, track project progress, and support better decision-making.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Project monitoring across different categories:
+  Roads, Health, Housing, Irrigation and Transit.
+- Role-based access for contractors and authorities.
+- Project progress and financial monitoring.
+- SPI, CPI and EAC indicators.
+- What-if analysis for manpower, funds and project blockers.
+- Dashboard visualizations and project data management.
 
-## Expanding the ESLint configuration
+## Technology Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js
+- JavaScript
+- Recharts
+- HTML and CSS
+
+## Project Purpose
+
+The aim of Karyatrackers is to make government construction project monitoring more organized, transparent and data-driven.
+
+## My Contribution
+
+Developed the project with AI-assisted development tools and explored frontend development, dashboard design, data visualization and project monitoring workflows.
+
+## Project Status
+
+Academic / Hackathon Project
+
